@@ -396,7 +396,7 @@
         <div class="term-foot">? for shortcuts</div>
       </div>
       <p class="hint">
-        위 명령어를 마우스로 드래그하거나 클릭 후 ${kbd(MOD)}+${kbd("A")} 전체 선택 →
+        위 명령어를 마우스로 <strong>드래그해 선택</strong>하세요 (클릭 한 번이면 전체가 선택돼요) →
         ${kbd(MOD)}+${kbd("C")} 복사 → 프롬프트 창을 클릭하고 ${kbd(MOD)}+${kbd("V")} 붙여넣기.
       </p>
       <div class="status" id="st"></div>`;
